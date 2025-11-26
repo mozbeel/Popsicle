@@ -1,0 +1,3 @@
+displayName = Popsicle
+author = mozbeel
+version = 0.1
